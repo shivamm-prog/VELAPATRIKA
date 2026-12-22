@@ -1,0 +1,122 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-accent: "Instrument Serif", Georgia, serif;
+  --font-devanagari: "Noto Serif Devanagari", Georgia, serif;
+  --color-primary: #781F35;
+  --color-burgundy-deep: #541426;
+  --color-gold: #C69C55;
+  --color-gold-light: #E5C991;
+  --color-ivory: #FAF7F2;
+  --color-ink: #292329;
+  --color-muted: #4A392C;
+  --color-success: #16845B;
+  --color-warning: #D99A28;
+  --color-danger: #C63D4F;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--color-ivory);
+    background-color: var(--color-primary);
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-accent {
+    font-family: var(--font-accent);
+    font-style: italic;
+  }
+}
+
+.app-mesh {
+  background-color: #781F35;
+  background-image:
+    radial-gradient(at 8% 4%, rgba(84, 20, 38, 0.72) 0px, transparent 48%),
+    radial-gradient(at 92% 8%, rgba(198, 156, 85, 0.22) 0px, transparent 42%),
+    radial-gradient(at 80% 94%, rgba(84, 20, 38, 0.65) 0px, transparent 48%),
+    radial-gradient(at 12% 88%, rgba(229, 201, 145, 0.14) 0px, transparent 42%);
+}
+
+/* Primary elevated cards: Champagne Gold with subtle metallic sheen & gold rim */
+.glass-surface {
+  color: #292329;
+  background: linear-gradient(155deg, rgba(212, 173, 102, 0.96) 0%, rgba(198, 156, 85, 0.97) 58%, rgba(187, 144, 72, 0.98) 100%);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(229, 201, 145, 0.72);
+  box-shadow:
+    inset 0 1px 0 rgba(250, 247, 242, 0.35),
+    0 18px 40px -18px rgba(34, 8, 16, 0.52);
+}
+
+/* Secondary panels: Rich Champagne Gold with slightly softer depth */
+.glass-panel {
+  color: #292329;
+  background: linear-gradient(160deg, rgba(206, 167, 97, 0.95) 0%, rgba(196, 154, 83, 0.96) 100%);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(229, 201, 145, 0.58);
+  box-shadow:
+    inset 0 1px 0 rgba(250, 247, 242, 0.25),
+    0 14px 32px -16px rgba(34, 8, 16, 0.48);
+}
+
+/* Sidebar: Deep Royal Burgundy */
+.glass-sidebar {
+  color: #FAF7F2;
+  background: rgba(84, 20, 38, 0.96);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-right: 1px solid rgba(229, 201, 145, 0.24);
+  box-shadow: 6px 0 30px -18px rgba(24, 5, 11, 0.6);
+}
+
+.text-gradient-primary {
+  background: linear-gradient(135deg, #541426 0%, #781F35 65%, #3B0E1A 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.text-gradient-gold {
+  background: linear-gradient(135deg, #FAF7F2 0%, #E5C991 58%, #C69C55 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Primary action button on gold/ivory surfaces: Deep Royal Burgundy */
+.bg-gradient-primary {
+  background: linear-gradient(135deg, #541426 0%, #781F35 65%, #8F2B44 100%);
+}
+
+/* Prominent Gold action button for dark burgundy headers & active sidebar pills */
+.bg-gradient-gold {
+  background: linear-gradient(135deg, #E5C991 0%, #C69C55 100%);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom subtle warm gold scrollbars on burgundy */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(84, 20, 38, 0.25);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(229, 201, 145, 0.42);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(229, 201, 145, 0.68);
+}

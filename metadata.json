@@ -1,0 +1,6 @@
+{
+  "name": "ClassResQ",
+  "description": "AI-powered college timetable disruption recovery and conflict-free rescheduling assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
